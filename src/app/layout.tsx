@@ -13,8 +13,31 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "PocketFlowGo - Streamline Your Workflow",
-  description: "Experience the power of PocketFlowGo. The ultimate tool for managing your flows on the go.",
+  title: {
+    default: "PocketFlowGo - Lightweight Workflow Engine in Go",
+    template: "%s | PocketFlowGo"
+  },
+  description: "PocketFlowGo is a lightweight, centralized task orchestration service written in Go. Manage flows with version control, execute tasks across remote workers, and persist state securely.",
+  keywords: ["Workflow Engine", "Go", "Golang", "Orchestration", "Task Management", "PocketFlowGo", "Open Source", "Workflow Automation"],
+  authors: [{ name: "nuknal" }],
+  creator: "nuknal",
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    url: "https://pocketflowgo.vercel.app/",
+    title: "PocketFlowGo - Lightweight Workflow Engine in Go",
+    description: "PocketFlowGo is a lightweight, centralized task orchestration service written in Go.",
+    siteName: "PocketFlowGo",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "PocketFlowGo - Lightweight Workflow Engine in Go",
+    description: "PocketFlowGo is a lightweight, centralized task orchestration service written in Go.",
+    creator: "@nuknal",
+  },
+  icons: {
+    icon: "/favicon.ico",
+  },
 };
 
 import { ThemeProvider } from "@/components/theme-provider"
